@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0"
+    />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <link rel="stylesheet" href="../static/css/style.css" />
+    <title>MEZUNİYET</title>
+  </head>
+  <body>
+    <header class="header">
+      <nav class="header__nav main-nav">
+        <ul class="main-nav__list main-list">
+          <li class="main-list__item list-item">
+            <a class="list-item__link" href="#home">EV</a>
+          </li>
+          <li class="main-list__item list-item">
+            <a class="list-item__link" href="#about">BİZİM HAKKIMIZDA</a>
+          </li>
+          <li class="main-list__item list-item">
+            <a class="list-item__link" href="#skills">YÖRESEL ÜRÜNLER</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main class="main">
+      <!-- Önizleme bölümü -->
+      <section class="main__home home" id="home">
+        <h1 class="home__title">Yemek Sitesi Projesi</h1>
+        <p class="home__subtitle"></p>
+      </section>
+      <!-- Hakkımda bölümü -->
+      <section class="main__about about" id="about">
+        <h2 class="about__title">Bizim HAKKIMIZDA</h2>
+        <div class="about__info info-block">
+          <p class="info-block__text">
+          Ahmet Beytullah Çelen, Mehmet Özcan, Zümra Kıran
+          Yemek Sitesidir
+          Yöresel yemekler kısmıdan tariflerimize ulaşabilirsiniz
+
+
+
+          </p>
+          <img
+            class="info-block__img"
+            src="../static/img/indir (3).jpg"
+            alt="me"
+            width="250"
+            height="250"
+          />
+        </div>
+      </section>
+      <!-- Beceriler bölümü -->
+      <section class="main__skills skills" id="skills">
+        <h2 class="skills__title">YÖRESEL ÜRNLER</h2>
+        <form action="/" method="POST">
+          <ul class="skills__list skills-list">
+            <li class="skills-list__skill skill">
+              <img
+                class="skill__img"
+                src="../static/img/Image20260109210322.jpg"
+                <p class="info-block__text">
+          Malzemeler:
+Haşlanmış tavuk göğsü, marul, domates, salatalık, mısır, zeytinyağı, limon, tuz.
+
+Yapılışı:
+Tavuğu didikle, sebzeleri doğra. Hepsini karıştır. Üzerine zeytinyağı, limon ve tuz ekle.
+
+
+
+          </p>
+                alt="python"
+                width="150"
+                height="150"
+              />
+              <span class="skill__info">BEYTİ KEBABI</span>
+              <input class="skill__button" type="submit" name="button_python" value="YAPILIŞI GÖR">
+            </li>
+            <li class="skills-list__skill skill">
+              <img
+                class="skill__img"
+                src="../static/img/Image20260109210330.jpg"
+                <p class="info-block__text">
+                  Malzemeler:
+
+3 adet beyti (ya da lavaş)
+
+200–250 g kıyma
+
+1 küçük soğan (rendelenmiş)
+
+Tuz, karabiber, pul biber
+
+1 yemek kaşığı sıvı yağ
+
+Üzeri için:
+
+Yoğurt
+
+Tereyağı + pul biber
+
+Yapılışı:
+
+Kıymayı soğan ve baharatlarla yoğur.
+
+Lavaşların içine ince şerit halinde koyup sar.
+
+Dilimleyip yağlanmış tavaya ya da fırın tepsisine diz.
+
+180°C fırında 20–25 dk pişir (ya da tavada çevirerek).
+
+Üzerine yoğurt ve kızdırılmış tereyağlı pul biber dök.
+
+Afiyet olsun 🌯
+
+
+                </p>
+                alt="discord"
+                width="150"
+                height="150"
+              />
+              <span class="skill__info">MIHLAMA</span>
+              <input class="skill__button" type="submit" name="button_discord" value="YAPILIŞI GÖR">
+            </li>
+            <li class="skills-list__skill skill">
+              <img
+                class="skill__img"
+                src="../static/img/Image20260109210334.jpg"
+                <p class="info-block__text">
+          Malzemeler:
+Tereyağı, 2 yumurta, 1–2 yemek kaşığı bal (veya şeker), az un (isteğe bağlı).
+
+Yapılışı:
+Tereyağını tavada erit. Yumurtaları kırıp hızlıca karıştır. Bal (veya şeker) ekle, istersen az un kat. Kıvam alınca ocaktan al.
+
+
+
+          </p>
+                alt="html"
+                width="150"
+                height="150"
+              />
+              <span class="skill__info">MELOCAN KAVURMASI</span>
+              <input class="skill__button" type="submit" name="button_html" value="YAPILIŞI GÖR">
+            </li>
+            <li class="skills-list__skill skill">
+              <img
+                class="skill__img"
+                src="../static/img/mısır_ekmeği.jpg"
+                alt="SQL"
+                width="150"
+                height="150"
+              />
+              <span class="skill__info">MISIR  EKMEĞİ</span>
+              <input class="skill__button" type="submit" name="button_db" value="YAPILIŞI GÖR">
+            </li>
+          </ul>
+        </form>
+        {% if button_python%}
+          <div class="skills__project project" id="project">
+              <img class="project__img" src="../static/img/python-project.png" alt="project" width="500">
+              <a class="project__link" href="">GitHub'da aç</a>
+          </div>
+        {% elif button_discord%}  
+          <div class="skills__project project" id="project">
+            <img class="project__img" src="../static/img/discord_proje.png" alt="project" width="500">
+            <a class="project__link" href="https://github.com/ahmet5020/1234.git">GitHub'da aç</a>
+          </div>
+        {% elif button_html%}  
+          <div class="skills__project project" id="project">
+            <img class="project__img" src="../static/img/python-project.png" alt="project" width="500">
+            <a class="project__link" href="https://github.com/ahmet5020/1234.git">GitHub'da aç</a>
+          </div>
+        {% elif button_db%}  
+        <div class="skills__project project" id="project">
+          <img class="project__img" src="../static/img/db_proje.png" alt="project" width="500">
+          <a class="project__link" href="https://github.com/ahmet5020/1234.git">GitHub'da aç</a>
+        </div>
+      {% endif %}
+      </section>
+      <!-- Geri bildirim formu -->
+      <section class="main__feedback feedback" id="feedback">
+        <h2 class="feedback__title">GERİ BİLDİRİM</h2>
+        <form action="" method="POST" class="feedback__form form">
+          <label for="email">
+            <input type="email" class="form__input" name="email" id="email" placeholder="E-mail" required>
+          </label>
+          <label for="text">
+            <textarea name="text" class="form__input" id="text" cols="70" rows="10" required placeholder="YORUM"></textarea>
+          </label>
+          <button class="form__button" type="submit">GÖNDER</button>
+        </form>
+      </section>
+    </main>
+    <!-- Sosyal medya bağlantıları için bir alt bilgi -->
+    <footer>
+
+    </footer>
+  </body>
+</html>
